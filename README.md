@@ -20,14 +20,6 @@
 </p>
 </div>
 
-**📚 What I want to learn next:**
-
-- C++
-- Design Patterns
-- Godot
-- Bash scripting
-- Rust
-
 ### Languages
 
 <div>
@@ -85,3 +77,13 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="windows8 logo" title="Windows" />
 </div>
+
+---
+
+**📚 What I want to learn next:**
+
+- C++
+- Design Patterns
+- Godot
+- Bash scripting
+- Rust
