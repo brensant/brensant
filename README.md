@@ -31,6 +31,8 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" title="Python"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="40" alt="bash logo" title="Bash" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" title="HTML5"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" title="CSS3"  />
@@ -54,6 +56,8 @@
   <img src="https://www.raylib.com/common/img/raylib_logo.png" height="40" alt="raylib logo" title="Raylib"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original-wordmark.svg" height="40" alt="raylib logo" title="Arduino"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" height="40" alt=n8n logo" title"n8n" />
 </div>
 
 ### Software
@@ -80,10 +84,14 @@
 
 ---
 
-**📚 What I want to learn next:**
+**📚 Currently Learning:**
 
 - C++
+- Java
 - Design Patterns
+
+**🎯 What I want to learn next:**
+
+- Svelte
 - Godot
-- Bash scripting
 - Rust
